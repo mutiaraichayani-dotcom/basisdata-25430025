@@ -1,4 +1,3 @@
-```sql
 -- =========================================
 -- F. TUGAS MANDIRI - MILESTONE PROYEK 9
 -- Nama : Mutiara Icha Yani
@@ -118,4 +117,3 @@ GROUP BY
     ps.id_pemasok,
     ps.nama_pemasok
 ORDER BY total_pembelian DESC;
-```
